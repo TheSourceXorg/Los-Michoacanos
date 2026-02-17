@@ -1,0 +1,75 @@
+{
+  "restaurant": "Los Michoacanos",
+  "menu": {
+    "Tacos": [
+      { "name": "Asada", "price": null },
+      { "name": "Tripa", "price": 3.99 },
+      { "name": "Lengua", "price": null },
+      { "name": "Barbacoa", "price": null },
+      { "name": "Carnitas", "price": null },
+      { "name": "Buche", "price": null },
+      { "name": "Adobada", "price": null },
+      { "name": "Cabeza", "price": 3.40 },
+      { "name": "Chorizo", "price": null },
+      { "name": "Chile Verde", "price": null },
+      { "name": "Chicharron", "price": null },
+      { "name": "Pollo", "price": null }
+    ],
+
+    "Tortas": [
+      { "name": "Carnes al Gusto", "price": 11.16 },
+      { "name": "Cubana", "price": 16.17 },
+      { "name": "Especial", "price": 12.78 }
+    ],
+
+    "Quesadillas": [
+      { "name": "Grande", "price": 11.70 },
+      { "name": "Supreme", "price": 12.79 }
+    ],
+
+    "Burritos": [
+      { "name": "Grande", "price": 13.00 },
+      { "name": "Supreme", "price": 14.04 },
+      { "name": "Mojado", "price": 15.08 },
+      { "name": "California", "price": 15.60 }
+    ],
+
+    "Menudo": [
+      { "name": "Grande", "price": 10.74 }
+    ],
+
+    "Combinaciones": [
+      { "name": "Asada", "price": null },
+      { "name": "Tripa", "price": 17.11 },
+      { "name": "Lengua", "price": null },
+      { "name": "Barbacoa", "price": null },
+      { "name": "Carnitas", "price": null },
+      { "name": "Buche", "price": null },
+      { "name": "Adobada", "price": null },
+      { "name": "Cabeza", "price": null },
+      { "name": "Chorizo", "price": null },
+      { "name": "Chile Verde", "price": null },
+      { "name": "Chicharron en Salsa", "price": null },
+      { "name": "Costillas", "price": 15.71 },
+      { "name": "Pollo", "price": null }
+    ],
+
+    "Sides": [
+      { "name": "Asada Fries", "price": 16.21 },
+      { "name": "Nachos", "price": 16.21 }
+    ],
+
+    "CarnesPorLibra": [
+      { "name": "Asada", "price": 19.74 },
+      { "name": "Lengua", "price": 19.74 },
+      { "name": "Tripas", "price": 19.74 },
+      { "name": "Barbacoa", "price": 19.74 },
+      { "name": "Carnitas", "price": 17.46 },
+      { "name": "Buche", "price": 17.46 },
+      { "name": "Adobada", "price": 17.46 },
+      { "name": "Chorizo", "price": 17.46 },
+      { "name": "Chicharron", "price": 17.46 },
+      { "name": "Pollo", "price": 17.46 }
+    ]
+  }
+}
